@@ -163,21 +163,11 @@ def build_analysis(league, prediction, details, ratings, games, ranks, cp):
 
 
 def render_analysis(a):
-    """解説を、Claudeが読む材料の文章にする"""
-    out = ["### 解説① 次節の試合の重み（結果ごとの確率。すべて予想値）", "",
-           "勝ち/分け/負けで確率がどれだけ変わるか。変化の大きい試合から順に並べている。", ""]
-    for m in a['next_matches']:
-        out.append(f"- {m['section']} {m['date']} {m['home']}（{m['home_rank']}位） vs {m['away']}（{m['away_rank']}位）")
-        for r in m['rows']:
-            draw = pct(r['draw']) if r['draw'] is not None else '-'
-            out.append(f"  - {r['team']}の{r['label']}（今 {pct(r['now'])}）: 勝てば {pct(r['win'])} / 分けなら {draw} / 負ければ {pct(r['lose'])}")
-    if not a['next_matches']:
-        out.append("（目立って確率が動く試合なし）")
+    """解説を、Claudeが読む材料の文章にする。
 
-    out += ["", "### 解説② ライン予想（最終的にその順位のチームが取る勝点。予想値）", ""]
-    out += [f"- {l['label']}: 勝点{l['median']}前後（8割の確率で{l['low']}〜{l['high']}）" for l in a['lines']]
-
-    out += ["", "### 解説③ 残り日程の厳しさ（残りの対戦相手の実力＝Eloの平均。1位が一番厳しい）", ""]
+    ①試合の重み・②ライン予想は投稿には使わない（管理画面でだけ見る）ので、材料に入れない。
+    """
+    out = ["### 解説③ 残り日程の厳しさ（残りの対戦相手の実力＝Eloの平均。1位が一番厳しい）", ""]
     if a['schedule']:
         spread = a['schedule'][0]['avg'] - a['schedule'][-1]['avg']
         verdict = 'クラブごとの差はほぼ無いので、③は使わない' if spread < 20 else 'クラブごとに差があるので話題にしてよい'
@@ -294,7 +284,7 @@ def main(leagues):
         f"- 対象リーグ: {' / '.join(leagues)}",
         "- 書き方は 投稿文の作り方.md、文体は 過去の投稿例.md を見ること。",
         "- 矢印は前回そのリーグを回したときとの比較（↗️上昇 ↘️下降 ➡️変化なし）。",
-        "- 解説①〜⑤は毎回全部使わない。その回に話題になるものを1〜2個だけ選ぶ。",
+        "- 解説③〜⑤は毎回全部使わない。その回に話題になるものを1〜2個だけ選ぶ。",
         "",
     ]
     details = load_json(os.path.join(DATA_DIR, 'prediction_details.json'))
