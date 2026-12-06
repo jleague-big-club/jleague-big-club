@@ -14,7 +14,7 @@ from selenium.common.exceptions import NoSuchElementException
 import os
 import re
 import unicodedata
-from datetime import date
+from datetime import date, timedelta
 
 # --- 設定 ---
 SAVE_DIRECTORY = r'C:\Users\mura\Desktop\その他\webサイト\jleague-big-club\data'
@@ -103,63 +103,84 @@ def to_csv_name(web_name):
     return WEB_TO_CSV_NAME.get(name, name)
 
 
-def scrape_season_results(driver, season_start):
-    """J1〜J3のシーズン開幕から今日までの全試合結果を取得する。
+# 公式サイトの日程ページは1回に250試合までしか表示しない（古い順に並び、それ以降は切れる）。
+# カップ戦も含めて数えられるので、期間を短く区切って取得する。
+WINDOW_DAYS = 21
+PAGE_LIMIT = 250
 
-    以前は「今週」のページだけを見ていたため、batを回すタイミング次第で
-    取りこぼした試合が二度と取り込まれなかった。期間を指定して毎回シーズン全体を取り直す。
-    カップ戦・天皇杯はリンク先の大会名（/match/leaguecup/ など）で除外する。
+
+def scrape_window(driver, league, start, end):
+    """1つの期間の、そのリーグのリーグ戦の結果を返す。(結果, 除外した件数, 大会不明の件数, 表示件数)"""
+    url = (f"https://www.jleague.jp/{league}/match/"
+           f"?startdate={start:%Y-%m-%d}&enddate={end:%Y-%m-%d}&period=custom")
+    driver.get(url)
+
+    try:
+        agree_button = WebDriverWait(driver, 3).until(EC.element_to_be_clickable((By.ID, "onetrust-accept-btn-handler")))
+        agree_button.click()
+        time.sleep(2)
+    except Exception:
+        pass
+
+    try:
+        WebDriverWait(driver, 15).until(
+            EC.presence_of_element_located((By.CSS_SELECTOR, "div.m-schedule--game-over"))
+        )
+    except Exception:
+        return {}, 0, 0, 0  # この期間に終わった試合なし（中断期間など）
+
+    # 読み込みの途中で数えないよう、試合数が増えなくなるまで待つ
+    previous = -1
+    for _ in range(15):
+        count = len(driver.find_elements(By.CSS_SELECTOR, "div.m-schedule--game-over"))
+        if count == previous:
+            break
+        previous = count
+        time.sleep(1)
+
+    results, skipped, no_link = {}, 0, 0
+    rows = driver.execute_script(SCRAPE_MATCHES_JS)
+    for row in rows:
+        parts = row['href'].split('/')
+        category = parts[2] if len(parts) > 2 else ''
+        if not category:
+            no_link += 1  # 大会が判別できない試合は取り込まない
+            continue
+        if category != league:
+            skipped += 1  # 天皇杯・ルヴァンカップなど
+            continue
+        if not (row['homeScore'].isdigit() and row['awayScore'].isdigit()):
+            continue
+        key = (to_csv_name(row['home']), to_csv_name(row['away']))
+        results[key] = (float(row['homeScore']), float(row['awayScore']))
+    return results, skipped, no_link, len(rows)
+
+
+def scrape_season_results(driver, start_dates):
+    """J1〜J3の試合結果を、リーグごとに start_dates[リーグ] から今日まで取得する。
+
+    以前は「今週」のページだけを見ていたため、batを回すタイミング次第で取りこぼした試合が
+    二度と取り込まれなかった。結果が未入力の一番古い試合の日付から取り直すので、取りこぼしも埋まる。
     """
     results = {}
     today = date.today()
     try:
-        print("--- Jリーグ公式サイトからシーズン全体の結果を取得中... ---")
+        print("--- Jリーグ公式サイトから試合結果を取得中... ---")
         for league in ['j1', 'j2', 'j3']:
-            url = (f"https://www.jleague.jp/{league}/match/"
-                   f"?startdate={season_start:%Y-%m-%d}&enddate={today:%Y-%m-%d}&period=custom")
-            print(f"  -> {url} を取得中...")
-            driver.get(url)
-
-            try:
-                agree_button = WebDriverWait(driver, 5).until(EC.element_to_be_clickable((By.ID, "onetrust-accept-btn-handler")))
-                agree_button.click()
-                time.sleep(2)
-            except Exception:
-                pass
-
-            try:
-                WebDriverWait(driver, 20).until(
-                    EC.presence_of_element_located((By.CSS_SELECTOR, "div.m-schedule--game-over"))
-                )
-            except Exception:
-                print(f"    -> {league.upper()} に試合終了の試合が見当たりません。スキップします。")
-                continue
-
-            # 読み込みの途中で数えないよう、試合数が増えなくなるまで待つ
-            previous = -1
-            for _ in range(15):
-                count = len(driver.find_elements(By.CSS_SELECTOR, "div.m-schedule--game-over"))
-                if count == previous:
-                    break
-                previous = count
-                time.sleep(1)
-
-            league_results = {}
-            skipped = 0
-            no_link = 0
-            for row in driver.execute_script(SCRAPE_MATCHES_JS):
-                parts = row['href'].split('/')
-                category = parts[2] if len(parts) > 2 else ''
-                if not category:
-                    no_link += 1  # 大会が判別できない試合は取り込まない
-                    continue
-                if category != league:
-                    skipped += 1  # 天皇杯・ルヴァンカップなど
-                    continue
-                if not (row['homeScore'].isdigit() and row['awayScore'].isdigit()):
-                    continue
-                key = (to_csv_name(row['home']), to_csv_name(row['away']))
-                league_results[key] = (float(row['homeScore']), float(row['awayScore']))
+            start = start_dates[league.upper()]
+            print(f"  -> {league.upper()}: {start} 〜 {today} を{WINDOW_DAYS}日ずつ取得")
+            league_results, skipped, no_link = {}, 0, 0
+            window_start = start
+            while window_start <= today:
+                window_end = min(window_start + timedelta(days=WINDOW_DAYS - 1), today)
+                found, s, n, shown = scrape_window(driver, league, window_start, window_end)
+                league_results.update(found)
+                skipped += s
+                no_link += n
+                if shown >= PAGE_LIMIT:
+                    print(f"    ★警告★ {league.upper()} {window_start}〜{window_end}: 表示が{PAGE_LIMIT}件の上限に達しました。"
+                          f"取りこぼしがあるかもしれないので、WINDOW_DAYS を短くしてください。")
+                window_start = window_end + timedelta(days=1)
 
             results[league.upper()] = league_results
             print(f"    -> {league.upper()}: リーグ戦{len(league_results)}件取得、カップ戦等{skipped}件除外")
@@ -182,7 +203,17 @@ def update_schedule(driver, filepath):
     season_label, season_start = detect_current_season(df)
     print(f"対象シーズン: {season_label}（開幕 {season_start}）")
 
-    all_results = scrape_season_results(driver, season_start)
+    # リーグごとに、結果が未入力の一番古い試合（今日まで）から取り直す。無ければ直近1週間
+    dates = pd.to_datetime(df['日付'], format='%y/%m/%d', errors='coerce')
+    today_ts = pd.Timestamp.today().normalize()
+    start_dates = {}
+    for league in ['J1', 'J2', 'J3']:
+        missing = dates[(df['年'].astype(str) == str(season_label)) & (df['リーグ'] == league)
+                        & df['ホーム得点'].isnull() & (dates <= today_ts)]
+        first_missing = missing.min().date() if not missing.empty else (today_ts - pd.Timedelta(days=7)).date()
+        start_dates[league] = max(first_missing, season_start)
+
+    all_results = scrape_season_results(driver, start_dates)
     if all_results is None:
         print("結果を取得できなかったため、処理を終了します。")
         return

@@ -197,14 +197,21 @@ def build_league_section(league, prediction, details, ratings, schedule, cp):
     if played.empty:
         return f"## {league}\n\nまだ消化試合がありません。\n", None
 
-    last_date = played['date'].max()
-    current_section = played.loc[played['date'] == last_date, '節'].iloc[0]
+    # 今節 = 結果が入っている中で一番大きい節。延期分の試合が後から行われても、古い節を今節と取り違えない
+    section_no = lambda s: int(''.join(c for c in str(s) if c.isdigit()) or 0)
+    current_section = max(played['節'], key=section_no)
+    section_games = games[games['節'] == current_section]
+    last_date = played.loc[played['節'] == current_section, 'date'].max()
     date_label = f"{last_date.month}/{last_date.day}"
     rank_df = pd.read_csv(os.path.join(DATA_DIR, f'{league.lower()}rank.csv'), encoding='utf-8-sig')
     ranks = {r['チーム名']: r for _, r in rank_df.iterrows()}
+    not_played = section_games[section_games['ホーム得点'].isna()]
 
     lines = [f"## {league}", "",
-             f"- 今節: {current_section}（最後の試合日 {last_date:%Y-%m-%d}）",
+             f"- 今節: {current_section}（今節の最後の試合日 {last_date:%Y-%m-%d}）",
+             f"- 今節の消化: {len(section_games) - len(not_played)}/{len(section_games)}試合"
+             + (f"（まだの試合: {'、'.join(f'{g.home} vs {g.away}（{g.date:%m/%d}）' for g in not_played.itertuples())}。"
+                "延期やこれからの試合。そのクラブは今節の結果に触れない）" if len(not_played) else ''),
              f"- 投稿の日付表記: {date_label}", "",
              "### 順位表", "",
              "| 順位 | クラブ | 勝点 | 試合 | 勝 | 分 | 敗 | 得失点差 |", "|---|---|---|---|---|---|---|---|"]
@@ -232,9 +239,9 @@ def build_league_section(league, prediction, details, ratings, schedule, cp):
             r = ranks.get(team)
             matches = team_matches(played, team)
             recent = matches[:5]
-            latest = matches[0] if matches else None
-            this_round = (f"{latest['result']}（{latest['venue']} {latest['opp']} {latest['score']}）"
-                          if latest is not None and latest['section'] == current_section else '今節は試合なし（未消化）')
+            this_match = next((m for m in matches if m['section'] == current_section), None)
+            this_round = (f"{this_match['result']}（{this_match['venue']} {this_match['opp']} {this_match['score']}）"
+                          if this_match is not None else '今節は試合なし（延期など。今節の結果には触れない）')
             nexts = upcoming[(upcoming['home'] == team) | (upcoming['away'] == team)].head(2)
             next_text = []
             for _, g in nexts.iterrows():
