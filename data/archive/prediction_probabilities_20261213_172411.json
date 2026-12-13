@@ -1,0 +1,1634 @@
+{
+  "J1": {
+    "FC東京": {
+      "champion": {
+        "prob": 0.4893,
+        "change": "up",
+        "diff": 0.0738
+      },
+      "acl": {
+        "prob": 0.9668,
+        "change": "up",
+        "diff": 0.0628
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "flat",
+        "diff": 0.0
+      }
+    },
+    "柏": {
+      "champion": {
+        "prob": 0.2361,
+        "change": "up",
+        "diff": 0.0815
+      },
+      "acl": {
+        "prob": 0.8784,
+        "change": "up",
+        "diff": 0.1666
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0004
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "up",
+        "diff": 0.0004
+      }
+    },
+    "町田": {
+      "champion": {
+        "prob": 0.1165,
+        "change": "up",
+        "diff": 0.0007
+      },
+      "acl": {
+        "prob": 0.7476,
+        "change": "up",
+        "diff": 0.088
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0004
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "up",
+        "diff": 0.0004
+      }
+    },
+    "神戸": {
+      "champion": {
+        "prob": 0.0889,
+        "change": "up",
+        "diff": 0.0372
+      },
+      "acl": {
+        "prob": 0.7051,
+        "change": "up",
+        "diff": 0.2213
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0002,
+        "change": "down",
+        "diff": -0.0025
+      },
+      "safe": {
+        "prob": 0.9998,
+        "change": "up",
+        "diff": 0.0025
+      }
+    },
+    "広島": {
+      "champion": {
+        "prob": 0.0411,
+        "change": "down",
+        "diff": -0.1158
+      },
+      "acl": {
+        "prob": 0.5502,
+        "change": "down",
+        "diff": -0.1604
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0001,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "safe": {
+        "prob": 0.9999,
+        "change": "flat",
+        "diff": 0.0
+      }
+    },
+    "横浜FM": {
+      "champion": {
+        "prob": 0.0143,
+        "change": "down",
+        "diff": -0.02
+      },
+      "acl": {
+        "prob": 0.3252,
+        "change": "down",
+        "diff": -0.0345
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0035,
+        "change": "down",
+        "diff": -0.0016
+      },
+      "safe": {
+        "prob": 0.9965,
+        "change": "up",
+        "diff": 0.0016
+      }
+    },
+    "川崎F": {
+      "champion": {
+        "prob": 0.0057,
+        "change": "down",
+        "diff": -0.0379
+      },
+      "acl": {
+        "prob": 0.25,
+        "change": "down",
+        "diff": -0.1863
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0062,
+        "change": "up",
+        "diff": 0.0028
+      },
+      "safe": {
+        "prob": 0.9938,
+        "change": "down",
+        "diff": -0.0028
+      }
+    },
+    "鹿島": {
+      "champion": {
+        "prob": 0.0036,
+        "change": "down",
+        "diff": -0.0098
+      },
+      "acl": {
+        "prob": 0.1517,
+        "change": "down",
+        "diff": -0.0886
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0217,
+        "change": "up",
+        "diff": 0.0046
+      },
+      "safe": {
+        "prob": 0.9783,
+        "change": "down",
+        "diff": -0.0046
+      }
+    },
+    "岡山": {
+      "champion": {
+        "prob": 0.0013,
+        "change": "down",
+        "diff": -0.003
+      },
+      "acl": {
+        "prob": 0.1253,
+        "change": "up",
+        "diff": 0.0123
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0204,
+        "change": "down",
+        "diff": -0.0233
+      },
+      "safe": {
+        "prob": 0.9796,
+        "change": "up",
+        "diff": 0.0233
+      }
+    },
+    "浦和": {
+      "champion": {
+        "prob": 0.0007,
+        "change": "down",
+        "diff": -0.0046
+      },
+      "acl": {
+        "prob": 0.0882,
+        "change": "down",
+        "diff": -0.0742
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0369,
+        "change": "up",
+        "diff": 0.0064
+      },
+      "safe": {
+        "prob": 0.9631,
+        "change": "down",
+        "diff": -0.0064
+      }
+    },
+    "京都": {
+      "champion": {
+        "prob": 0.0017,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0907,
+        "change": "up",
+        "diff": 0.0326
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0489,
+        "change": "down",
+        "diff": -0.0426
+      },
+      "safe": {
+        "prob": 0.9511,
+        "change": "up",
+        "diff": 0.0426
+      }
+    },
+    "名古屋": {
+      "champion": {
+        "prob": 0.0005,
+        "change": "down",
+        "diff": -0.0006
+      },
+      "acl": {
+        "prob": 0.0522,
+        "change": "up",
+        "diff": 0.0021
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0629,
+        "change": "down",
+        "diff": -0.0611
+      },
+      "safe": {
+        "prob": 0.9371,
+        "change": "up",
+        "diff": 0.0611
+      }
+    },
+    "千葉": {
+      "champion": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0002
+      },
+      "acl": {
+        "prob": 0.0146,
+        "change": "down",
+        "diff": -0.0064
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.1995,
+        "change": "down",
+        "diff": -0.0321
+      },
+      "safe": {
+        "prob": 0.8005,
+        "change": "up",
+        "diff": 0.0321
+      }
+    },
+    "水戸": {
+      "champion": {
+        "prob": 0.0001,
+        "change": "up",
+        "diff": 0.0001
+      },
+      "acl": {
+        "prob": 0.0149,
+        "change": "up",
+        "diff": 0.0051
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.2054,
+        "change": "down",
+        "diff": -0.1205
+      },
+      "safe": {
+        "prob": 0.7946,
+        "change": "up",
+        "diff": 0.1205
+      }
+    },
+    "清水": {
+      "champion": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0003
+      },
+      "acl": {
+        "prob": 0.0115,
+        "change": "down",
+        "diff": -0.0058
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.2223,
+        "change": "down",
+        "diff": -0.0354
+      },
+      "safe": {
+        "prob": 0.7777,
+        "change": "up",
+        "diff": 0.0354
+      }
+    },
+    "C大阪": {
+      "champion": {
+        "prob": 0.0001,
+        "change": "down",
+        "diff": -0.001
+      },
+      "acl": {
+        "prob": 0.0106,
+        "change": "down",
+        "diff": -0.0199
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.1997,
+        "change": "up",
+        "diff": 0.0328
+      },
+      "safe": {
+        "prob": 0.8003,
+        "change": "down",
+        "diff": -0.0328
+      }
+    },
+    "東京V": {
+      "champion": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0001
+      },
+      "acl": {
+        "prob": 0.0065,
+        "change": "down",
+        "diff": -0.0074
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.2694,
+        "change": "down",
+        "diff": -0.011
+      },
+      "safe": {
+        "prob": 0.7306,
+        "change": "up",
+        "diff": 0.011
+      }
+    },
+    "G大阪": {
+      "champion": {
+        "prob": 0.0001,
+        "change": "up",
+        "diff": 0.0001
+      },
+      "acl": {
+        "prob": 0.009,
+        "change": "up",
+        "diff": 0.0009
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.2942,
+        "change": "down",
+        "diff": -0.0543
+      },
+      "safe": {
+        "prob": 0.7058,
+        "change": "up",
+        "diff": 0.0543
+      }
+    },
+    "長崎": {
+      "champion": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0001
+      },
+      "acl": {
+        "prob": 0.0015,
+        "change": "down",
+        "diff": -0.008
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.4898,
+        "change": "up",
+        "diff": 0.1748
+      },
+      "safe": {
+        "prob": 0.5102,
+        "change": "down",
+        "diff": -0.1748
+      }
+    },
+    "福岡": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0002
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.9189,
+        "change": "up",
+        "diff": 0.1638
+      },
+      "safe": {
+        "prob": 0.0811,
+        "change": "down",
+        "diff": -0.1638
+      }
+    }
+  },
+  "J2": {
+    "新潟": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.656,
+        "change": "up",
+        "diff": 0.1752
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "flat",
+        "diff": 0.0
+      }
+    },
+    "仙台": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.3382,
+        "change": "up",
+        "diff": 0.1119
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0008
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "up",
+        "diff": 0.0008
+      }
+    },
+    "富山": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.3107,
+        "change": "up",
+        "diff": 0.0104
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0002
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "up",
+        "diff": 0.0002
+      }
+    },
+    "横浜FC": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.2271,
+        "change": "up",
+        "diff": 0.0071
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0002
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "up",
+        "diff": 0.0002
+      }
+    },
+    "大宮": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.1634,
+        "change": "up",
+        "diff": 0.0044
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0005
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "up",
+        "diff": 0.0005
+      }
+    },
+    "宮崎": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.1239,
+        "change": "down",
+        "diff": -0.0649
+      },
+      "relegation": {
+        "prob": 0.0002,
+        "change": "down",
+        "diff": -0.0008
+      },
+      "safe": {
+        "prob": 0.9998,
+        "change": "up",
+        "diff": 0.0008
+      }
+    },
+    "磐田": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0489,
+        "change": "down",
+        "diff": -0.0105
+      },
+      "relegation": {
+        "prob": 0.0006,
+        "change": "down",
+        "diff": -0.0052
+      },
+      "safe": {
+        "prob": 0.9994,
+        "change": "up",
+        "diff": 0.0052
+      }
+    },
+    "鳥栖": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0499,
+        "change": "up",
+        "diff": 0.0157
+      },
+      "relegation": {
+        "prob": 0.0008,
+        "change": "down",
+        "diff": -0.0134
+      },
+      "safe": {
+        "prob": 0.9992,
+        "change": "up",
+        "diff": 0.0134
+      }
+    },
+    "札幌": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0335,
+        "change": "down",
+        "diff": -0.1095
+      },
+      "relegation": {
+        "prob": 0.0025,
+        "change": "up",
+        "diff": 0.0016
+      },
+      "safe": {
+        "prob": 0.9975,
+        "change": "down",
+        "diff": -0.0016
+      }
+    },
+    "湘南": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0345,
+        "change": "down",
+        "diff": -0.1244
+      },
+      "relegation": {
+        "prob": 0.0019,
+        "change": "up",
+        "diff": 0.0014
+      },
+      "safe": {
+        "prob": 0.9981,
+        "change": "down",
+        "diff": -0.0014
+      }
+    },
+    "いわき": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0085,
+        "change": "down",
+        "diff": -0.0009
+      },
+      "relegation": {
+        "prob": 0.0109,
+        "change": "down",
+        "diff": -0.035
+      },
+      "safe": {
+        "prob": 0.9891,
+        "change": "up",
+        "diff": 0.035
+      }
+    },
+    "徳島": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0044,
+        "change": "up",
+        "diff": 0.0014
+      },
+      "relegation": {
+        "prob": 0.0315,
+        "change": "down",
+        "diff": -0.0709
+      },
+      "safe": {
+        "prob": 0.9685,
+        "change": "up",
+        "diff": 0.0709
+      }
+    },
+    "秋田": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0002,
+        "change": "down",
+        "diff": -0.0051
+      },
+      "relegation": {
+        "prob": 0.0816,
+        "change": "up",
+        "diff": 0.0075
+      },
+      "safe": {
+        "prob": 0.9184,
+        "change": "down",
+        "diff": -0.0075
+      }
+    },
+    "大分": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0006,
+        "change": "down",
+        "diff": -0.0089
+      },
+      "relegation": {
+        "prob": 0.121,
+        "change": "up",
+        "diff": 0.055
+      },
+      "safe": {
+        "prob": 0.879,
+        "change": "down",
+        "diff": -0.055
+      }
+    },
+    "山形": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0002,
+        "change": "down",
+        "diff": -0.001
+      },
+      "relegation": {
+        "prob": 0.1807,
+        "change": "up",
+        "diff": 0.018
+      },
+      "safe": {
+        "prob": 0.8193,
+        "change": "down",
+        "diff": -0.018
+      }
+    },
+    "藤枝": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.2544,
+        "change": "down",
+        "diff": -0.0905
+      },
+      "safe": {
+        "prob": 0.7456,
+        "change": "up",
+        "diff": 0.0905
+      }
+    },
+    "八戸": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0003
+      },
+      "relegation": {
+        "prob": 0.3176,
+        "change": "down",
+        "diff": -0.1113
+      },
+      "safe": {
+        "prob": 0.6824,
+        "change": "up",
+        "diff": 0.1113
+      }
+    },
+    "今治": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0005
+      },
+      "relegation": {
+        "prob": 0.381,
+        "change": "up",
+        "diff": 0.0168
+      },
+      "safe": {
+        "prob": 0.619,
+        "change": "down",
+        "diff": -0.0168
+      }
+    },
+    "栃木C": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0001
+      },
+      "relegation": {
+        "prob": 0.71,
+        "change": "up",
+        "diff": 0.1512
+      },
+      "safe": {
+        "prob": 0.29,
+        "change": "down",
+        "diff": -0.1512
+      }
+    },
+    "甲府": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.9053,
+        "change": "up",
+        "diff": 0.0773
+      },
+      "safe": {
+        "prob": 0.0947,
+        "change": "down",
+        "diff": -0.0773
+      }
+    }
+  },
+  "J3": {
+    "相模原": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.6468,
+        "change": "up",
+        "diff": 0.2106
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "flat",
+        "diff": 0.0
+      }
+    },
+    "FC大阪": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.4316,
+        "change": "up",
+        "diff": 0.08
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "flat",
+        "diff": 0.0
+      }
+    },
+    "鹿児島": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.2178,
+        "change": "down",
+        "diff": -0.0567
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "flat",
+        "diff": 0.0
+      }
+    },
+    "岐阜": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.1542,
+        "change": "down",
+        "diff": -0.0937
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "flat",
+        "diff": 0.0
+      }
+    },
+    "山口": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.3082,
+        "change": "up",
+        "diff": 0.0929
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "flat",
+        "diff": 0.0
+      }
+    },
+    "奈良": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.1111,
+        "change": "down",
+        "diff": -0.1289
+      },
+      "relegation": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "safe": {
+        "prob": 1.0,
+        "change": "flat",
+        "diff": 0.0
+      }
+    },
+    "金沢": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0394,
+        "change": "up",
+        "diff": 0.0015
+      },
+      "relegation": {
+        "prob": 0.0002,
+        "change": "down",
+        "diff": -0.0001
+      },
+      "safe": {
+        "prob": 0.9998,
+        "change": "up",
+        "diff": 0.0001
+      }
+    },
+    "長野": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0186,
+        "change": "down",
+        "diff": -0.0142
+      },
+      "relegation": {
+        "prob": 0.0006,
+        "change": "up",
+        "diff": 0.0001
+      },
+      "safe": {
+        "prob": 0.9994,
+        "change": "down",
+        "diff": -0.0001
+      }
+    },
+    "琉球": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.023,
+        "change": "down",
+        "diff": -0.0332
+      },
+      "relegation": {
+        "prob": 0.0002,
+        "change": "down",
+        "diff": -0.0002
+      },
+      "safe": {
+        "prob": 0.9998,
+        "change": "up",
+        "diff": 0.0002
+      }
+    },
+    "栃木SC": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0172,
+        "change": "down",
+        "diff": -0.0073
+      },
+      "relegation": {
+        "prob": 0.0005,
+        "change": "down",
+        "diff": -0.0005
+      },
+      "safe": {
+        "prob": 0.9995,
+        "change": "up",
+        "diff": 0.0005
+      }
+    },
+    "愛媛": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0141,
+        "change": "down",
+        "diff": -0.02
+      },
+      "relegation": {
+        "prob": 0.0011,
+        "change": "up",
+        "diff": 0.0009
+      },
+      "safe": {
+        "prob": 0.9989,
+        "change": "down",
+        "diff": -0.0009
+      }
+    },
+    "熊本": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0124,
+        "change": "down",
+        "diff": -0.0218
+      },
+      "relegation": {
+        "prob": 0.0014,
+        "change": "up",
+        "diff": 0.0006
+      },
+      "safe": {
+        "prob": 0.9986,
+        "change": "down",
+        "diff": -0.0006
+      }
+    },
+    "福島": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0046,
+        "change": "down",
+        "diff": -0.007
+      },
+      "relegation": {
+        "prob": 0.0045,
+        "change": "up",
+        "diff": 0.0013
+      },
+      "safe": {
+        "prob": 0.9955,
+        "change": "down",
+        "diff": -0.0013
+      }
+    },
+    "北九州": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0005,
+        "change": "down",
+        "diff": -0.0021
+      },
+      "relegation": {
+        "prob": 0.0391,
+        "change": "up",
+        "diff": 0.0277
+      },
+      "safe": {
+        "prob": 0.9609,
+        "change": "down",
+        "diff": -0.0277
+      }
+    },
+    "松本": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0003,
+        "change": "up",
+        "diff": 0.0001
+      },
+      "relegation": {
+        "prob": 0.0561,
+        "change": "down",
+        "diff": -0.0453
+      },
+      "safe": {
+        "prob": 0.9439,
+        "change": "up",
+        "diff": 0.0453
+      }
+    },
+    "滋賀": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.0526,
+        "change": "down",
+        "diff": -0.0521
+      },
+      "safe": {
+        "prob": 0.9474,
+        "change": "up",
+        "diff": 0.0521
+      }
+    },
+    "鳥取": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0002,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.065,
+        "change": "down",
+        "diff": -0.0636
+      },
+      "safe": {
+        "prob": 0.935,
+        "change": "up",
+        "diff": 0.0636
+      }
+    },
+    "讃岐": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "down",
+        "diff": -0.0002
+      },
+      "relegation": {
+        "prob": 0.1489,
+        "change": "up",
+        "diff": 0.0606
+      },
+      "safe": {
+        "prob": 0.8511,
+        "change": "down",
+        "diff": -0.0606
+      }
+    },
+    "群馬": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.2887,
+        "change": "up",
+        "diff": 0.1094
+      },
+      "safe": {
+        "prob": 0.7113,
+        "change": "down",
+        "diff": -0.1094
+      }
+    },
+    "高知": {
+      "champion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "acl": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "promotion": {
+        "prob": 0.0,
+        "change": "flat",
+        "diff": 0.0
+      },
+      "relegation": {
+        "prob": 0.3411,
+        "change": "down",
+        "diff": -0.0388
+      },
+      "safe": {
+        "prob": 0.6589,
+        "change": "up",
+        "diff": 0.0388
+      }
+    }
+  },
+  "updated_at": {
+    "J1": "2026-12-06T22:01:31+09:00",
+    "J2": "2026-12-06T22:01:31+09:00",
+    "J3": "2026-12-06T22:01:31+09:00"
+  },
+  "is_reference": false
+}
