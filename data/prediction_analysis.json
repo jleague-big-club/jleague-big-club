@@ -2,123 +2,228 @@
   "J1": {
     "next_matches": [
       {
-        "section": "第16節",
-        "date": "04/14",
-        "home": "京都",
-        "home_rank": 12,
-        "away": "神戸",
-        "away_rank": 5,
-        "swing": 0.25709999999999994,
+        "section": "第21節",
+        "date": "02/13",
+        "home": "長崎",
+        "home_rank": 19,
+        "away": "福岡",
+        "away_rank": 20,
+        "swing": 0.242,
         "rows": [
           {
-            "team": "京都",
-            "label": "ACL圏内確率",
-            "now": 0.0427,
-            "win": 0.0755,
-            "draw": 0.0371,
-            "lose": 0.0129
-          },
-          {
-            "team": "京都",
+            "team": "長崎",
             "label": "降格確率",
-            "now": 0.0752,
-            "win": 0.0383,
-            "draw": 0.07,
-            "lose": 0.1207
+            "now": 0.6071,
+            "win": 0.4979,
+            "draw": 0.6506,
+            "lose": 0.7399
           },
           {
-            "team": "神戸",
-            "label": "優勝確率",
-            "now": 0.0411,
-            "win": 0.0734,
-            "draw": 0.0302,
-            "lose": 0.0219
-          },
-          {
-            "team": "神戸",
-            "label": "ACL圏内確率",
-            "now": 0.5804,
-            "win": 0.7241,
-            "draw": 0.561,
-            "lose": 0.467
+            "team": "福岡",
+            "label": "降格確率",
+            "now": 0.9598,
+            "win": 0.9197,
+            "draw": 0.9594,
+            "lose": 0.9833
           }
         ]
       },
       {
-        "section": "第16節",
-        "date": "12/16",
-        "home": "鹿島",
-        "home_rank": 9,
-        "away": "町田",
-        "away_rank": 3,
-        "swing": 0.15659999999999996,
+        "section": "第21節",
+        "date": "02/13",
+        "home": "神戸",
+        "home_rank": 5,
+        "away": "川崎F",
+        "away_rank": 6,
+        "swing": 0.23940000000000006,
         "rows": [
           {
-            "team": "鹿島",
-            "label": "ACL圏内確率",
-            "now": 0.0868,
-            "win": 0.1437,
-            "draw": 0.075,
-            "lose": 0.0425
-          },
-          {
-            "team": "鹿島",
-            "label": "降格確率",
-            "now": 0.0304,
-            "win": 0.0106,
-            "draw": 0.0289,
-            "lose": 0.0514
-          },
-          {
-            "team": "町田",
+            "team": "神戸",
             "label": "優勝確率",
-            "now": 0.143,
-            "win": 0.2029,
-            "draw": 0.1325,
-            "lose": 0.0927
+            "now": 0.084,
+            "win": 0.1283,
+            "draw": 0.0647,
+            "lose": 0.042
           },
           {
-            "team": "町田",
+            "team": "神戸",
             "label": "ACL圏内確率",
-            "now": 0.8286,
-            "win": 0.9076,
-            "draw": 0.826,
-            "lose": 0.751
+            "now": 0.6934,
+            "win": 0.7917,
+            "draw": 0.6714,
+            "lose": 0.5754
+          },
+          {
+            "team": "川崎F",
+            "label": "優勝確率",
+            "now": 0.0242,
+            "win": 0.0442,
+            "draw": 0.0219,
+            "lose": 0.0125
+          },
+          {
+            "team": "川崎F",
+            "label": "ACL圏内確率",
+            "now": 0.4479,
+            "win": 0.5874,
+            "draw": 0.4536,
+            "lose": 0.348
           }
         ]
       },
       {
-        "section": "第16節",
-        "date": "12/16",
-        "home": "G大阪",
-        "home_rank": 16,
-        "away": "柏",
-        "away_rank": 2,
-        "swing": 0.1409,
+        "section": "第21節",
+        "date": "02/14",
+        "home": "東京V",
+        "home_rank": 18,
+        "away": "浦和",
+        "away_rank": 13,
+        "swing": 0.23850000000000005,
         "rows": [
+          {
+            "team": "東京V",
+            "label": "降格確率",
+            "now": 0.4186,
+            "win": 0.2963,
+            "draw": 0.4535,
+            "lose": 0.5348
+          },
+          {
+            "team": "浦和",
+            "label": "ACL圏内確率",
+            "now": 0.0328,
+            "win": 0.0552,
+            "draw": 0.0286,
+            "lose": 0.019
+          },
+          {
+            "team": "浦和",
+            "label": "降格確率",
+            "now": 0.0583,
+            "win": 0.0168,
+            "draw": 0.0456,
+            "lose": 0.1022
+          }
+        ]
+      },
+      {
+        "section": "第21節",
+        "date": "02/13",
+        "home": "C大阪",
+        "home_rank": 17,
+        "away": "G大阪",
+        "away_rank": 11,
+        "swing": 0.23620000000000002,
+        "rows": [
+          {
+            "team": "C大阪",
+            "label": "降格確率",
+            "now": 0.3588,
+            "win": 0.235,
+            "draw": 0.3838,
+            "lose": 0.4712
+          },
+          {
+            "team": "G大阪",
+            "label": "ACL圏内確率",
+            "now": 0.0369,
+            "win": 0.0612,
+            "draw": 0.0338,
+            "lose": 0.0181
+          },
           {
             "team": "G大阪",
             "label": "降格確率",
-            "now": 0.1825,
-            "win": 0.1049,
-            "draw": 0.1897,
-            "lose": 0.2458
-          },
+            "now": 0.0462,
+            "win": 0.0139,
+            "draw": 0.0465,
+            "lose": 0.0747
+          }
+        ]
+      },
+      {
+        "section": "第21節",
+        "date": "02/13",
+        "home": "町田",
+        "home_rank": 4,
+        "away": "千葉",
+        "away_rank": 12,
+        "swing": 0.22230000000000005,
+        "rows": [
           {
-            "team": "柏",
+            "team": "町田",
             "label": "優勝確率",
-            "now": 0.1737,
-            "win": 0.2392,
-            "draw": 0.1596,
-            "lose": 0.1167
+            "now": 0.0684,
+            "win": 0.0966,
+            "draw": 0.054,
+            "lose": 0.0364
           },
           {
-            "team": "柏",
+            "team": "町田",
             "label": "ACL圏内確率",
-            "now": 0.8684,
-            "win": 0.9274,
-            "draw": 0.862,
-            "lose": 0.8102
+            "now": 0.6546,
+            "win": 0.7546,
+            "draw": 0.6105,
+            "lose": 0.5323
+          },
+          {
+            "team": "千葉",
+            "label": "ACL圏内確率",
+            "now": 0.034,
+            "win": 0.0675,
+            "draw": 0.0354,
+            "lose": 0.0144
+          },
+          {
+            "team": "千葉",
+            "label": "降格確率",
+            "now": 0.046,
+            "win": 0.0213,
+            "draw": 0.0398,
+            "lose": 0.0643
+          }
+        ]
+      },
+      {
+        "section": "第21節",
+        "date": "02/13",
+        "home": "広島",
+        "home_rank": 2,
+        "away": "岡山",
+        "away_rank": 9,
+        "swing": 0.20579999999999998,
+        "rows": [
+          {
+            "team": "広島",
+            "label": "優勝確率",
+            "now": 0.1064,
+            "win": 0.1424,
+            "draw": 0.0963,
+            "lose": 0.0505
+          },
+          {
+            "team": "広島",
+            "label": "ACL圏内確率",
+            "now": 0.7681,
+            "win": 0.8501,
+            "draw": 0.7425,
+            "lose": 0.6443
+          },
+          {
+            "team": "岡山",
+            "label": "ACL圏内確率",
+            "now": 0.0544,
+            "win": 0.1048,
+            "draw": 0.0571,
+            "lose": 0.0263
+          },
+          {
+            "team": "岡山",
+            "label": "降格確率",
+            "now": 0.0321,
+            "win": 0.0081,
+            "draw": 0.0292,
+            "lose": 0.0466
           }
         ]
       }
@@ -139,143 +244,143 @@
     ],
     "schedule": [
       {
-        "team": "福岡",
-        "table_rank": 20,
-        "avg": 1506,
-        "games": 19,
+        "team": "清水",
+        "table_rank": 15,
+        "avg": 1508,
+        "games": 18,
         "hardness_rank": 1
       },
       {
-        "team": "G大阪",
-        "table_rank": 16,
-        "avg": 1505,
-        "games": 20,
+        "team": "福岡",
+        "table_rank": 20,
+        "avg": 1508,
+        "games": 18,
         "hardness_rank": 2
       },
       {
-        "team": "鹿島",
-        "table_rank": 9,
-        "avg": 1504,
-        "games": 20,
+        "team": "浦和",
+        "table_rank": 13,
+        "avg": 1505,
+        "games": 18,
         "hardness_rank": 3
       },
       {
         "team": "長崎",
         "table_rank": 19,
-        "avg": 1504,
-        "games": 19,
+        "avg": 1505,
+        "games": 18,
         "hardness_rank": 4
       },
       {
         "team": "京都",
-        "table_rank": 12,
+        "table_rank": 10,
         "avg": 1503,
-        "games": 20,
+        "games": 19,
         "hardness_rank": 5
       },
       {
-        "team": "水戸",
-        "table_rank": 15,
-        "avg": 1502,
-        "games": 19,
+        "team": "千葉",
+        "table_rank": 12,
+        "avg": 1503,
+        "games": 18,
         "hardness_rank": 6
       },
       {
         "team": "C大阪",
         "table_rank": 17,
-        "avg": 1502,
-        "games": 19,
+        "avg": 1503,
+        "games": 18,
         "hardness_rank": 7
+      },
+      {
+        "team": "鹿島",
+        "table_rank": 8,
+        "avg": 1502,
+        "games": 18,
+        "hardness_rank": 8
       },
       {
         "team": "東京V",
         "table_rank": 18,
         "avg": 1502,
-        "games": 19,
-        "hardness_rank": 8
-      },
-      {
-        "team": "浦和",
-        "table_rank": 10,
-        "avg": 1501,
-        "games": 19,
+        "games": 18,
         "hardness_rank": 9
       },
       {
-        "team": "名古屋",
-        "table_rank": 11,
-        "avg": 1501,
-        "games": 19,
+        "team": "岡山",
+        "table_rank": 9,
+        "avg": 1500,
+        "games": 18,
         "hardness_rank": 10
       },
       {
-        "team": "千葉",
-        "table_rank": 13,
-        "avg": 1501,
-        "games": 19,
+        "team": "広島",
+        "table_rank": 2,
+        "avg": 1498,
+        "games": 18,
         "hardness_rank": 11
       },
       {
-        "team": "清水",
+        "team": "名古屋",
         "table_rank": 14,
-        "avg": 1501,
-        "games": 19,
+        "avg": 1498,
+        "games": 18,
         "hardness_rank": 12
       },
       {
-        "team": "岡山",
-        "table_rank": 8,
-        "avg": 1500,
-        "games": 19,
+        "team": "町田",
+        "table_rank": 4,
+        "avg": 1497,
+        "games": 18,
         "hardness_rank": 13
       },
       {
-        "team": "川崎F",
-        "table_rank": 7,
-        "avg": 1499,
-        "games": 19,
+        "team": "G大阪",
+        "table_rank": 11,
+        "avg": 1497,
+        "games": 18,
         "hardness_rank": 14
-      },
-      {
-        "team": "横浜FM",
-        "table_rank": 6,
-        "avg": 1498,
-        "games": 19,
-        "hardness_rank": 15
-      },
-      {
-        "team": "広島",
-        "table_rank": 4,
-        "avg": 1497,
-        "games": 19,
-        "hardness_rank": 16
-      },
-      {
-        "team": "神戸",
-        "table_rank": 5,
-        "avg": 1497,
-        "games": 20,
-        "hardness_rank": 17
-      },
-      {
-        "team": "町田",
-        "table_rank": 3,
-        "avg": 1496,
-        "games": 20,
-        "hardness_rank": 18
-      },
-      {
-        "team": "柏",
-        "table_rank": 2,
-        "avg": 1495,
-        "games": 20,
-        "hardness_rank": 19
       },
       {
         "team": "FC東京",
         "table_rank": 1,
-        "avg": 1494,
+        "avg": 1496,
+        "games": 18,
+        "hardness_rank": 15
+      },
+      {
+        "team": "水戸",
+        "table_rank": 16,
+        "avg": 1496,
+        "games": 18,
+        "hardness_rank": 16
+      },
+      {
+        "team": "柏",
+        "table_rank": 3,
+        "avg": 1495,
+        "games": 18,
+        "hardness_rank": 17
+      },
+      {
+        "team": "神戸",
+        "table_rank": 5,
+        "avg": 1495,
         "games": 19,
+        "hardness_rank": 18
+      },
+      {
+        "team": "川崎F",
+        "table_rank": 6,
+        "avg": 1495,
+        "games": 18,
+        "hardness_rank": 19
+      },
+      {
+        "team": "横浜FM",
+        "table_rank": 7,
+        "avg": 1495,
+        "games": 18,
         "hardness_rank": 20
       }
     ],
@@ -286,132 +391,132 @@
         "table_rank": 1,
         "most_likely": 1,
         "low": 1,
-        "high": 4
-      },
-      {
-        "team": "柏",
-        "table_rank": 2,
-        "most_likely": 2,
-        "low": 1,
-        "high": 6
-      },
-      {
-        "team": "町田",
-        "table_rank": 3,
-        "most_likely": 2,
-        "low": 1,
-        "high": 6
+        "high": 3
       },
       {
         "team": "広島",
+        "table_rank": 2,
+        "most_likely": 2,
+        "low": 1,
+        "high": 7
+      },
+      {
+        "team": "柏",
+        "table_rank": 3,
+        "most_likely": 3,
+        "low": 2,
+        "high": 8
+      },
+      {
+        "team": "町田",
         "table_rank": 4,
-        "most_likely": 4,
+        "most_likely": 3,
         "low": 2,
         "high": 8
       },
       {
         "team": "神戸",
         "table_rank": 5,
-        "most_likely": 4,
+        "most_likely": 3,
         "low": 2,
-        "high": 9
-      },
-      {
-        "team": "横浜FM",
-        "table_rank": 6,
-        "most_likely": 6,
-        "low": 3,
-        "high": 11
+        "high": 8
       },
       {
         "team": "川崎F",
-        "table_rank": 7,
-        "most_likely": 6,
+        "table_rank": 6,
+        "most_likely": 5,
         "low": 3,
-        "high": 11
+        "high": 10
       },
       {
-        "team": "岡山",
-        "table_rank": 8,
-        "most_likely": 9,
-        "low": 5,
-        "high": 15
+        "team": "横浜FM",
+        "table_rank": 7,
+        "most_likely": 7,
+        "low": 3,
+        "high": 12
       },
       {
         "team": "鹿島",
+        "table_rank": 8,
+        "most_likely": 8,
+        "low": 4,
+        "high": 13
+      },
+      {
+        "team": "岡山",
         "table_rank": 9,
-        "most_likely": 9,
+        "most_likely": 11,
         "low": 6,
         "high": 16
       },
       {
-        "team": "浦和",
+        "team": "京都",
         "table_rank": 10,
         "most_likely": 10,
+        "low": 6,
+        "high": 16
+      },
+      {
+        "team": "G大阪",
+        "table_rank": 11,
+        "most_likely": 11,
+        "low": 7,
+        "high": 16
+      },
+      {
+        "team": "千葉",
+        "table_rank": 12,
+        "most_likely": 12,
+        "low": 7,
+        "high": 16
+      },
+      {
+        "team": "浦和",
+        "table_rank": 13,
+        "most_likely": 14,
         "low": 7,
         "high": 17
       },
       {
         "team": "名古屋",
-        "table_rank": 11,
-        "most_likely": 12,
-        "low": 7,
-        "high": 17
-      },
-      {
-        "team": "京都",
-        "table_rank": 12,
-        "most_likely": 12,
-        "low": 7,
-        "high": 17
-      },
-      {
-        "team": "千葉",
-        "table_rank": 13,
-        "most_likely": 12,
-        "low": 8,
-        "high": 17
+        "table_rank": 14,
+        "most_likely": 16,
+        "low": 9,
+        "high": 18
       },
       {
         "team": "清水",
-        "table_rank": 14,
-        "most_likely": 14,
-        "low": 8,
+        "table_rank": 15,
+        "most_likely": 15,
+        "low": 9,
         "high": 18
       },
       {
         "team": "水戸",
-        "table_rank": 15,
-        "most_likely": 17,
-        "low": 9,
-        "high": 18
-      },
-      {
-        "team": "G大阪",
         "table_rank": 16,
-        "most_likely": 16,
-        "low": 9,
+        "most_likely": 17,
+        "low": 10,
         "high": 18
       },
       {
         "team": "C大阪",
         "table_rank": 17,
         "most_likely": 18,
-        "low": 10,
+        "low": 12,
         "high": 19
       },
       {
         "team": "東京V",
         "table_rank": 18,
         "most_likely": 18,
-        "low": 11,
+        "low": 12,
         "high": 19
       },
       {
         "team": "長崎",
         "table_rank": 19,
         "most_likely": 19,
-        "low": 13,
+        "low": 14,
         "high": 20
       },
       {
@@ -1362,5 +1467,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-13T17:24:12+09:00"
+  "updated_at": "2026-12-19T18:39:33+09:00"
 }
